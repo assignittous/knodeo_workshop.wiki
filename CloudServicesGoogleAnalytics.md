@@ -1,13 +1,19 @@
 CloudServicesGoogle.md
 
 
-#### Using JWT (Service Tokens)
-
-Configure a JWT auth client with your service account email and the pem file that contains your private key. Google Developers Console only provide `.p12` files, but you can convert a `.p12` to `.pem` with the following command:
+## Convert Your P12 file to a PEM file
 
 ``` sh
 openssl pkcs12 -in key.p12 -nocerts -passin pass:notasecret -nodes -out key.pem
 ```
+
+
+
+
+#### Using JWT (Service Tokens)
+
+Configure a JWT auth client with your service account email and the pem file that contains your private key. Google Developers Console only provide `.p12` files, but you can convert a `.p12` to `.pem` with the following command:
+
 
 Construct a JWT client, and authenticate your requests.
 
